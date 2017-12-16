@@ -31,7 +31,7 @@ layred.l - Использование #WS_EX_LAYERED для отрисовки �
 *hDevice.Device - Контекст окна *Device. - [Create]
 
 ## Пример
-`
+```
 XIncludeFile "..\Device.pb"
 
 Global event
@@ -65,4 +65,4 @@ Repeat
 ForEver
 
 Device::Release()
-`
+```
