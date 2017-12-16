@@ -8,8 +8,12 @@
 
 **Параметры**
 
-hWnd.l  - Handle Window;
+hWnd.l  - Handle Window
 
-device.l - Константы типа device; 
+device.l - Константы типа device
 
 **#DEVICE_GDI** - Используется для отрисовки библиотека GDIPlus (GDI+)
+
+**#DEVICE_D3D9** - Используется для отрисовки библиотека D3D9 (DirectX9)
+
+**#DEVICE_NONE**  - Пустой контекст
