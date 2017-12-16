@@ -8,7 +8,8 @@
 
 **Параметры**
 
-_hWnd.l_  - Handle Window;
+hWnd.l  - Handle Window;
 
-_device.l_ - Константы типа device; 
-    **#DEVICE_GDI** - Используется для отрисовки библиотека GDIPlus (GDI+)
+device.l - Константы типа device; 
+
+**#DEVICE_GDI** - Используется для отрисовки библиотека GDIPlus (GDI+)
